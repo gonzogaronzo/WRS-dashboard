@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assessments — WRS Teacher Hub</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="container">
+    
+<div class="header">
+  <div class="brand">
+    <div class="logo"></div>
+    <h1>WRS Teacher Hub</h1>
+  </div>
+  <nav class="nav">
+    <a href="index.html">Dashboard</a>
+    <a href="assessment.html">Assessments</a>
+    <a href="lesson-plan.html">Lesson Generator</a>
+    <a href="resources.html">Resources</a>
+  </nav>
+</div>
+
+    <div class="kicker">Assessments</div>
+    <h2 class="section-title">Choose an assessment flow</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h3>WADE</h3>
+        <p>Wilson Assessment for Decoding and Encoding. Launch recorder/log, then submit to master sheet.</p>
+        <div class="actions">
+          <button class="button" data-demo="Launch WADE">Launch</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Dictation</h3>
+        <p>Regular & nonsense words, sentences. Tag by Step/Substep; error types recorded per attempt.</p>
+        <div class="actions">
+          <button class="button" data-demo="Open Dictation Module">Open</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>High Frequency Words</h3>
+        <p>Substep-by-substep HFW checks. Track for reading & spelling mastery.</p>
+        <div class="actions">
+          <button class="button" data-demo="Open HFW Check">Open</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Fluency & Comprehension</h3>
+        <p>Timed reads, prosody notes, retell rubric, S.O.S. checkpoints. Store audio with link.</p>
+        <div class="actions">
+          <button class="button" data-demo="Start Fluency Session">Start</button>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Quick Log</h2>
+    <form class="form">
+      <div class="col-6">
+        <label>Student</label><br>
+        <input class="input" placeholder="Student name">
+      </div>
+      <div class="col-6">
+        <label>Step/Substep</label><br>
+        <input class="input" placeholder="e.g., 3.2">
+      </div>
+      <div class="col-12">
+        <label>Notes</label><br>
+        <input class="input" placeholder="Observations / next steps">
+      </div>
+      <div class="col-12">
+        <button class="button" type="button" data-demo="Save Quick Log">Save</button>
+      </div>
+    </form>
+
+    <p class="notice">Wire these buttons to your Google Apps Script endpoints (POST to Sheet; return IDs).</p>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

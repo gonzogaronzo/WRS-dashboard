@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lesson Generator — WRS Teacher Hub</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="container">
+    
+<div class="header">
+  <div class="brand">
+    <div class="logo"></div>
+    <h1>WRS Teacher Hub</h1>
+  </div>
+  <nav class="nav">
+    <a href="index.html">Dashboard</a>
+    <a href="assessment.html">Assessments</a>
+    <a href="lesson-plan.html">Lesson Generator</a>
+    <a href="resources.html">Resources</a>
+  </nav>
+</div>
+
+    <div class="kicker">Lesson Generator</div>
+    <div class="hero">
+      Configure by current Step/Substep and target word sets (AB/A/B) for Block 1–3.
+    </div>
+
+    <form class="form">
+      <div class="col-6">
+        <label>Step/Substep</label><br>
+        <input class="input" placeholder="e.g., 5.3">
+      </div>
+      <div class="col-6">
+        <label>Group</label><br>
+        <select class="input">
+          <option>Group 1</option><option>Group 2</option><option>Group 3</option><option>Group 4</option><option>Group 5</option><option>Group 6</option>
+        </select>
+      </div>
+      <div class="col-12">
+        <label>Include</label><br>
+        <div class="row">
+          <div>
+            <span class="label">HFW</span> <span class="sub">from current substep</span>
+          </div>
+          <div class="row-actions">
+            <button class="button" type="button" data-demo="Toggle HFW">Toggle</button>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <span class="label">Wordlists</span> <span class="sub">AB + A/B (age-appropriate)</span>
+          </div>
+          <div class="row-actions">
+            <button class="button" type="button" data-demo="Select Wordlists">Select</button>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <span class="label">Dictation</span> <span class="sub">words & sentences</span>
+          </div>
+          <div class="row-actions">
+            <button class="button" type="button" data-demo="Pick Dictation">Pick</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-12">
+        <div class="hr"></div>
+        <div class="actions">
+          <button class="button" type="button" data-demo="Generate Teacher Lesson (10-Part)">Generate Teacher Lesson (10‑Part)</button>
+          <button class="button" type="button" data-demo="Generate Student Slides">Generate Student Slides</button>
+        </div>
+      </div>
+    </form>
+    <p class="notice">Student slides spec: single-syllable graphemes as color tiles; multisyllable words as black text on white syllable tiles; affixes as black on yellow tiles with hyphen placement.</p>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
